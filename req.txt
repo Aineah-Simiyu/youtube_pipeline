@@ -1,0 +1,6 @@
+apache-airflow==2.9.0
+requests
+python-dotenv
+psycopg2-binary
+pandas
+google-api-python-client
